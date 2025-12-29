@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Performance Prediction</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h2>Employee Performance Prediction</h2>
+
+        {% if error %}
+            <div class="alert alert-danger mt-4">
+                <strong>Error:</strong> {{ error }}
+            </div>
+        {% endif %}
+        
+        {% if employee %}
+            <div class="card mt-4">
+                <div class="card-body">
+                    <h4>Employee Details:</h4>
+                    <ul>
+                        <li><strong>Employee ID:</strong> {{ employee['emp_id'] }}</li>
+                        <li><strong>Name:</strong> {{ employee['name'] }}</li>
+                        <li><strong>Attendance:</strong> {{ employee['attendance'] }}</li>
+                        <li><strong>Task Score:</strong> {{ employee['task_score'] }}</li>
+                        <li><strong>Teamwork Score:</strong> {{ employee['teamwork_score'] }}</li>
+                        <li><strong>Feedback Score:</strong> {{ employee['feedback_score'] }}</li>
+                    </ul>
+                </div>
+            </div>
+        {% else %}
+            <form method="POST" action="/predict">
+                <div class="form-group mt-4">
+                    <label for="emp_id">Employee ID</label>
+                    <input type="text" id="emp_id" name="emp_id" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Predict Performance</button>
+            </form>
+        {% endif %}
+
+        {% if score != "N/A" %}
+            <div class="card mt-4">
+                <div class="card-body">
+                    <h4>Predicted Performance:</h4>
+                    <p><strong>Predicted Score:</strong> {{ score }}</p>
+                    <p><strong>Predicted Category:</strong> {{ category }}</p>
+                </div>
+            </div>
+        {% else %}
+            <p><strong>No predictions available. Please submit an employee ID.</strong></p>
+        {% endif %}
+        
+        <a href="/" class="btn btn-primary mt-4">Back to Dashboard</a>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

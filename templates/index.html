@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Performance Tracking System</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fdfdfd;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+
+        .nav-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+            padding: 12px 24px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background-color: #f0f0f0;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            background-color: #ddd;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Employee Performance Tracking System</h1>
+
+    <div class="nav-container">
+        <a class="nav-link" href="/add">Add New Employee</a>
+        <a class="nav-link" href="/view">View All Employees</a>
+        <a class="nav-link" href="/update">Update Employee</a>
+        <a class="nav-link" href="/delete">Delete Employee</a>
+        <a class="nav-link" href="/predict">Predict Employee</a>
+    </div>
+</body>
+</html>

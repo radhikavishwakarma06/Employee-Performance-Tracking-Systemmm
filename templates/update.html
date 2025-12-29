@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Employee</title>
+</head>
+<body>
+    <h1>Update Employee Details</h1>
+    <form action="/update-employee" method="POST">
+
+        <label for="emp_id">Employee ID (to update):</label><br>
+        <input type="text" id="emp_id" name="emp_id" required><br><br>
+
+        <label for="name">Employee Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="department">Department:</label><br>
+        <input type="text" id="department" name="department"><br><br>
+
+        <label for="join_date">Join Date:</label><br>
+        <input type="text" id="join_date" name="join_date"><br><br>
+
+
+        <label for="attendance">Attendance:</label><br>
+        <input type="number" id="attendance" name="attendance"><br><br>
+
+        <label for="task_score">Task Score:</label><br>
+        <input type="number" id="task_score" name="task_score"><br><br>
+
+        <label for="teamwork_score">Teamwork Score:</label><br>
+        <input type="number" id="teamwork_score" name="teamwork_score"><br><br>
+
+        <label for="feedback_score">Feedback Score:</label><br>
+        <input type="number" id="feedback_score" name="feedback_score"><br><br>
+
+       
+
+        <input type="submit" value="Update Employee">
+    </form>
+</body>
+</html>

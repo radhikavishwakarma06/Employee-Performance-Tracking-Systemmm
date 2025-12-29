@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View Employees</title>
+</head>
+<body>
+    <h1>Employee List</h1>
+    <table border="1">
+        <tr>
+            <th>Emp ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Join Date</th>
+            <th>Attendance</th>
+            <th>Task Score</th>
+            <th>Teamwork</th>
+            <th>Feedback</th>
+            <th>predicted_score</th>
+            <th>predicted_category</th>
+        </tr>
+        {% for emp in employees %}
+        <tr>
+            <td>{{ emp.emp_id }}</td>
+            <td>{{ emp.name }}</td>
+            <td>{{ emp.department }}</td>
+            <td>{{ emp.join_date }}</td>
+            <td>{{ emp.attendance }}</td>
+            <td>{{ emp.task_score }}</td>
+            <td>{{ emp.teamwork_score }}</td>
+            <td>{{ emp.feedback_score }}</td>
+            <td>{{ emp.predicted_score }}</td>
+            <td>{{ emp.predicted_category }}</td>
+
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
